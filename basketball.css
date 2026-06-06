@@ -1,0 +1,86 @@
+body{
+    display: flex;
+    gap: 160px;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #1B244A;
+}
+.home{
+    width: 149;
+    height: 36;
+    top: 68px;
+    left: 85px;
+    font-family: Verdana;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 35.89px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #EEEEEE;
+
+
+}
+.guest{
+    width: 149;
+    height: 36;
+    top: 68px;
+    left: 85px;
+    font-family: Verdana;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 35.89px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #EEEEEE;
+}
+
+.back{
+    width: 155;
+    height: 120;
+    opacity: 1;
+    top: 125px;
+    left: 82px;
+    border-radius: 5px;
+    background-color: #080001;
+
+}
+.count{
+    width: 117;
+    height: 120;
+    opacity: 1;
+    top: 125px;
+    left: 100px;
+    font-family: Cursed Timer ULil;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 90px;
+    line-height: 126.67px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #F94F6D;
+
+}
+button{
+    width: 45;
+    height: 45;
+    opacity: 1;
+    top: 271px;
+    left: 82px;
+    border-radius: 5px;
+    border-width: 2px;
+    font-family: Cursed Timer ULiL;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 27.81px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #9AABD8;
+    background-color: transparent;
+    border-color:  #9AABD8;
+
+}
